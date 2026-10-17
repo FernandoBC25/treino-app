@@ -1,0 +1,24 @@
+.exercise-form-page .routine-overview-header { align-items:center; margin-bottom:24px; }
+.exercise-form-page .routine-overview-header h1 { font-size:21px; }
+.exercise-form-page .muscle-picker { margin-top:12px; }
+.exercise-form-page .muscle-picker button { min-height:108px; }
+.exercise-form-page .muscle-picker img { height:72px; }
+.exercise-form-page .exercise-name-field { margin-top:22px; }
+.exercise-form-page .editor-field { color:#17231f; font-weight:600; }
+.exercise-form-page input,.exercise-form-page textarea { font-weight:400; }
+.exercise-sets { margin-top:18px; }
+.exercise-sets h2,.exercise-repetitions legend { font-size:15px; font-weight:600; margin:0 0 8px; }
+.number-stepper { display:flex; align-items:center; border:1px solid #e4e9ed; border-radius:12px; padding:2px; min-width:0; background:white; }
+.exercise-sets .number-stepper { max-width:225px; }
+.number-stepper button { width:44px; min-height:44px; flex-shrink:0; background:#f3f4f6; border:0; border-radius:10px; font-size:22px; color:#46586b; cursor:pointer; }
+.number-stepper button:disabled { opacity:.35; cursor:default; }
+.number-stepper input { border:0; border-radius:6px; min-width:0; width:100%; flex:1; text-align:center; padding:6px 0; font-size:15px; color:#17231f; background:white; min-height:44px; appearance:textfield; }
+.number-stepper input::-webkit-inner-spin-button,.number-stepper input::-webkit-outer-spin-button { appearance:none; margin:0; }
+.exercise-repetitions { padding:0; border:0; margin:18px 0; min-width:0; }
+.exercise-reps-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.exercise-reps-grid>div { min-width:0; }
+.exercise-reps-grid>div>span { font-size:12px; color:#697483; display:block; margin-bottom:4px; }
+.exercise-repetitions>p { color:#697483; font-size:11px; margin:7px 0 0; }
+.exercise-form-page textarea { width:100%; border:1px solid #e0e5eb; border-radius:11px; padding:12px; font:inherit; font-weight:400; resize:vertical; min-height:88px; color:#17231f; background:white; }
+.exercise-form-page .routine-save { margin-top:20px; }
+.exercise-form-page { padding-bottom:calc(28px + env(safe-area-inset-bottom,0px)); }

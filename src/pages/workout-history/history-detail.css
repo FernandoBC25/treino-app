@@ -1,0 +1,53 @@
+/* Detail components own these styles; icon bounds do not depend on a page ancestor. */
+.history-detail-page .history-header { margin-bottom: 18px; gap: 6px; }
+.history-detail-page .history-header h1 { font-size: 25px; line-height: 1.25; }
+.history-session-header { display: flex; align-items: center; gap: 12px; padding: 18px 14px; margin-bottom: 24px; border: 1px solid #d2ebda; border-radius: 16px; background: linear-gradient(125deg, #f3fcf5, #dff4e3); }
+.history-session-heading { flex: 1; min-width: 0; }
+.history-session-date { margin: 0 0 8px; color: #3e6056; font-size: 14px; line-height: 1.45; }
+.history-session-sequence { margin: 0 0 4px; font-size: 13px; color: #52715f; }
+.history-session-heading h2.history-session-name { margin: 0 0 10px; font-size: 27px; line-height: 1.15; letter-spacing: -0.6px; overflow-wrap: anywhere; color: #0c2117; }
+.history-session-status { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 15px; font-weight: 700; color: var(--history-status, #42634e); }
+.history-session-rating { display: grid; justify-items: center; gap: 5px; flex: 0 0 82px; text-align: center; }
+.history-session-face { display: block; width: 64px; height: 64px; }
+.history-session-face > svg { display: block; width: 64px; height: 64px; max-width: 64px; max-height: 64px; }
+.history-session-rating p { margin: 0; color: #123b24; font-size: 14px; font-weight: 650; line-height: 1.4; }
+:is(.history-exercises-section, .history-cardio-section, .history-comment-section) > .history-section-heading { display: flex; gap: 9px; align-items: center; margin: 0 0 14px; color: #101e18; font-size: 21px; line-height: 1.3; font-weight: 750; letter-spacing: -0.45px; }
+.history-section-heading > svg { color: #158347; }
+.history-recorded-exercise { min-width: 0; margin-top: 14px; padding: 0; overflow: hidden; border: 1px solid #dae5de; border-radius: 14px; background: #fff; }
+.history-exercise-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 12px; background: #168348; color: #fff; }
+.history-exercise-heading h3 { flex: 1 1 170px; min-width: 0; margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; overflow-wrap: anywhere; }
+.history-exercise-heading > span { padding: 4px 9px; border-radius: 20px; background: #e1f5df; color: #123c21; font-size: 12px; line-height: 1.4; font-weight: 650; }
+.history-recorded-exercise table { width: calc(100% - 16px); margin: 8px; table-layout: fixed; border-collapse: collapse; background: #fff; }
+.history-recorded-exercise thead { background: #e0f3e3; color: #173d26; }
+.history-recorded-exercise th, .history-recorded-exercise td { padding: 9px 4px; line-height: 1.4; font-size: 16px; text-align: center; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.history-recorded-exercise thead th { border: 0; font-size: 13px; font-weight: 700; }
+.history-recorded-exercise tbody th, .history-recorded-exercise tbody td { background: #fff; border-bottom: 1px solid #e4ebe7; }
+.history-recorded-exercise tbody th { font-weight: 650; }
+.history-recorded-exercise tbody tr:last-child > * { border-bottom: 0; }
+.history-empty-sets, .history-set-draft { margin: 0; padding: 12px; font-size: 14px; color: #586c5e; overflow-wrap: anywhere; }
+.history-set-draft { border-top: 1px solid #e8eee9; }
+.history-cardio-section, .history-comment-section { margin-top: 24px; min-width: 0; }
+.history-cardio-panel { padding: 14px; background: #eff9f1; border: 1px solid #d4eadb; border-radius: 16px; }
+.history-cardio-title { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.history-cardio-title > span { display: grid; place-items: center; border-radius: 14px; background: #d3edda; width: 56px; height: 56px; flex: 0 0 56px; color: #12833e; }
+.history-cardio-title > div { min-width: 0; }
+.history-cardio-title h3 { margin: 0; font-size: 21px; line-height: 1.3; overflow-wrap: anywhere; }
+.history-cardio-title p { margin: 3px 0 0; font-size: 13px; line-height: 1.4; color: #456b56; }
+.history-cardio-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(126px, 100%), 1fr)); gap: 10px; }
+.history-cardio-metric { display: grid; justify-items: start; gap: 5px; min-width: 0; padding: 12px; border: 1px solid #dceade; border-radius: 12px; background: #fff; }
+.history-cardio-metric > svg { color: #158347; }
+.history-cardio-metric strong { font-size: 23px; line-height: 1.2; color: #17482c; overflow-wrap: anywhere; }
+.history-cardio-metric small { font-size: 13px; font-weight: 600; }
+.history-cardio-metric > span { color: #4c6755; font-size: 13px; line-height: 1.4; }
+.history-cardio-absence { padding: 10px 12px; border-radius: 10px; background: #f6f8f6; color: #586c5e; font-size: 14px; }
+.history-cardio-absence p { margin: 4px 0; }
+.history-cardio-planned { font-size: 13px; }
+.history-comment-card { padding: 14px; background: #fff; border: 1px solid #dfe7e1; border-radius: 14px; }
+.history-comment-card p { margin: 0; font-size: 16px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 374px) {
+  .history-session-header { padding: 14px 12px; gap: 10px; }
+  .history-session-heading h2.history-session-name { font-size: 24px; }
+  .history-session-rating { flex-basis: 72px; }
+  .history-session-face, .history-session-face > svg { width: 56px; height: 56px; }
+  :is(.history-exercises-section, .history-cardio-section, .history-comment-section) > .history-section-heading { font-size: 19px; }
+}
