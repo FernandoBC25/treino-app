@@ -67,6 +67,10 @@
 .home-manage-routine { display:block; color:#006742; text-align:center; margin:20px 0; }
 .home-empty h2 { font-size:20px; }
 .home-empty a { color:#006742; }
+.home-empty-welcome { margin-left: 0; padding: 20px; border: 1px solid #dcece1; border-radius: 18px; background: #f4faf6; overflow-wrap: anywhere; }
+.home-empty-welcome h2 { margin: 0 0 10px; color: var(--color-text); }
+.home-empty-welcome p { margin: 0 0 18px; }
+.home-empty-welcome a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; max-width: 100%; padding: 10px 18px; border-radius: 12px; background: #16854b; color: #fff; font-weight: 600; text-decoration: none; }
 .development-tools { border-top:1px dashed #adb8b0; padding:12px 0; font-size:12px; color:#657469; }
 .development-tools button { min-height:44px; margin-top:12px; }
 .start-workout-button { border:0; cursor:pointer; }
